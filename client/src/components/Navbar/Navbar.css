@@ -1,0 +1,172 @@
+.main-nav{
+    min-height: 50px;
+    width: 100%;
+    margin: 0% auto;
+    position: fixed;
+    z-index: 6;
+    top: 0;
+    left: 0;
+    background-color: rgb(247, 248, 252);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    border-bottom: 2px solid rgb(176, 164, 250);
+  }
+  
+  .navbar{
+    height: 100%;
+    min-width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .navbar div{
+    height: 100%;
+    min-width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  
+  #bit-bridge-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    border-radius: 50%;;
+  }
+  
+  .nav-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 35px;
+    padding-right: 10px;
+  }
+  
+  .nav-item{
+    margin: 0px 3px;
+    font-size: small;
+    font-weight: 500;
+    text-decoration: none;
+    color: black;
+    transition: 0.2s;
+  }
+  
+  .nav-btn{
+    cursor: pointer;
+    border-radius: 20px;
+    padding: 10px 20px;
+  }
+  
+  .nav-item:hover{
+    color: rgb(107, 116, 192);
+  }
+  
+  .navbar div form{
+    max-width: min-content;
+    flex-grow: 1;
+    padding: 0px 12px;
+    position: relative;
+    margin-right: 20px;
+  }
+  
+  .navbar div form input{
+    min-width: 100%;
+    margin:0;
+    padding: 8px 10px 8px 50px;
+    font-size: 13px;
+    border: solid 1px #00000033;
+    border-radius: 3px;
+    color: black;
+    background-color: white;
+  }
+  input[type=text]{
+    background-color: white;
+    color: black;
+  }
+  
+  .navbar form .search-icon{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left:25px;
+    top:9.5px;
+  }
+  
+  .nav-links{
+    padding: 7px 13px;
+    margin-left: 10px;
+    border: solid 1px white;
+    border-radius: 3px;
+    cursor: pointer;
+    
+  }
+  
+  .nav-links:hover{
+    background-color: rgb(225, 227, 242);
+    color: rgb(107, 116, 192);
+  }
+
+  @media screen and (max-width: 720px){
+    .navbar{
+      margin-left: 50px;
+    }
+    .nav-logo{
+      padding-left: 0px;
+    }
+    #bit-bridge-logo{
+      margin-left: 0px;
+    }
+  }
+
+  @media screen and (max-width: 400px){
+    .main-nav{
+      height: 40px;
+    }
+    .navbar{
+      margin-left: 50px;
+    }
+    .nav-logo{
+      height:35px;
+      padding-left: 0px;
+    }
+    #bit-bridge-logo{
+      height: 40px;
+      margin-left: 0px;
+    }
+    .navbar input{
+      min-width: 40px;
+      width: 30%;
+      height: 10px;
+      font-size: 8px;
+    }
+    .nav-links{
+      font-size: 10px;
+      padding: 5px;
+    }
+    .main-nav{
+      justify-content: flex-start;
+    }
+  }
+
+  #search-bar{
+    background-color: rgb(225, 227, 242);
+  }
+
+  #login-btn{
+    background-color: rgb(107, 116, 192);
+    border-radius: 5px;
+    color: white;
+  }
+
+  #login-btn:hover{
+    background-color: rgb(225, 227, 242);
+    color: rgb(107, 116, 192);
+  }
