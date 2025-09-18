@@ -137,10 +137,8 @@ const Hero = () => {
         <div className=" w-[90vw] md:w-1/2 flex justify-start md:justify-center flex-col md:flex-row gap-5">
           <div className="w-1/2">
           <h5 className="text-white text-2xl mt-2 mb-4">Developers</h5>
-          <a href="https://www.linkedin.com/in/alok-verma-20s/" target="_blank" className="  text-[16px] text-[rgb(133,131,131)] mt-4 mb-[10px] block">Alok Verma</a>
-          <a href="https://www.linkedin.com/in/abhay-khator-a98724232/" target="_blank" className=" text-[16px] text-[rgb(133,131,131)] mt-4 mb-[10px] block">Abhay Khator</a>
-          <a href="https://www.linkedin.com/in/gaurav-ghidode-2b1900221/" target="_blank" className=" text-[16px] text-[rgb(133,131,131)] mt-4 mb-[10px] block">Gaurav Ghidode</a>
-          <a href="https://www.linkedin.com/in/iris-sahu-6a7144226/" target="_blank" className=" text-[16px] text-[rgb(133,131,131)] mt-4 mb-[10px] block">Iris Sahu</a>
+          <a href="https://www.linkedin.com/in/govind-singh-131806232/" target="_blank" className="  text-[16px] text-[rgb(133,131,131)] mt-4 mb-[10px] block">Govind singh</a>
+          
           </div>
           <div className="">
             <h5 className="get-touch text-white text-2xl mt-[5px] mb-3">GET IN TOUCH</h5>

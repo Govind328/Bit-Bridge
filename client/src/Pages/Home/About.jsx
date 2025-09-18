@@ -13,15 +13,12 @@ const About = () => {
                         <h1>About</h1>
                     </div>
                     <div>
-                        <p>Bit-Bridge is a discussion website developed by students of NITJ</p>
+                        <p>Bit-Bridge is a discussion website developed by student of NITJ</p>
                         <p>The main purpose of developing this website is to provide a platform to students of NITJ to interact and discuss their ideas and doubts regarding academics and projects. Bit-Bridge aims at bridging the gap between students by forming a community and allowing it's users to share their thoughts and ideas to boost innovaion.</p>
                         
-                        <h3>Authors</h3>
+                        <h3>Author</h3>
                         <ul>
-                            <li>Gaurav Ghidode</li>
-                            <li>Alok Verma</li>
-                            <li>Iris Sahu</li>
-                            <li>Abhay Khator</li>
+                            <li>Govind Singh</li>
                         </ul>
                     </div>
                 </div>

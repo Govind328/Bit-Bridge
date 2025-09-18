@@ -13,11 +13,9 @@ const Contact = () => {
                         <h1>Contact</h1>
                     </div>
                     <div>
-                        <p>For any queries or suggestions, you can contact us at:</p>
+                        <p>For any queries or suggestions, you can contact me at:</p>
                         <ul>
-                            <li><a className='contact-links' href="mailto:gauravg.it.21@nitj.ac.in">gauravg.it.21@nitj.ac.in</a></li>
-                            <li><a className='contact-links' href="mailto:alokv.it.21@nitj.ac.in">alokv.it.21@nitj.ac.in</a></li>
-                            <li><a className='contact-links' href="mailto:iriss.it.21@nitj.ac.in">iriss.it.21@nitj.ac.in</a></li>
+                            <li><a className='contact-links' href="mailto:iriss.it.21@nitj.ac.in">govinds.it.21@nitj.ac.in</a></li>
                         </ul>
                     </div>
                 </div>

@@ -8,7 +8,7 @@
         "test": "echo \"Error: no test specified\" && exit 1",
         "start": "nodemon index.js"
     },
-    "author": "Alok Verma",
+    "author": "Govind Singh",
     "license": "ISC",
     "dependencies": {
         "axios": "^1.6.8",
